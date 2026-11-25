@@ -197,6 +197,12 @@
   justify-content: center;
 }
 
+.reveal .board {
+  height: 704px;
+  max-width: none;
+  max-height: none;
+}
+
 /* The Spotify player of js/recording.js at the foot of the slide; the score leaves room for it. */
 .reveal section[data-spotify] .score-only,
 .reveal section[data-spotify] .edition { height: 610px; }
