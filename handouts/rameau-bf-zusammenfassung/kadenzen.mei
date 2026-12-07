@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Rameaus Kadenzformen in der basse fondamentale</title>
+      </titleStmt>
+      <pubStmt/>
+      <notesStmt>
+        <annot>Wie in Niels Pfeffer, Einführung in Rameaus Basse fondamentale (Mai 2020), Abschnitt 2.3. Wo zwei Noten übereinander stehen, sind es Oktavlagen desselben Fundaments.</annot>
+      </notesStmt>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef>
+            <staffGrp>
+              <staffDef n="1" lines="5">
+                <clef shape="F" line="4"/>
+                <meterSig count="4" unit="4" visible="false"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1">
+              <staff n="1">
+                <layer n="1">
+                  <note pname="c" oct="3" dur="4"/>
+                  <note pname="g" oct="3" dur="4"/>
+                  <note pname="c" oct="3" dur="2"/>
+                </layer>
+                <layer n="2">
+                  <space dur="4"/>
+                  <note pname="g" oct="2" dur="4"/>
+                  <space dur="2"/>
+                </layer>
+              </staff>
+              <harm staff="1" place="below" tstamp="2"><fb><f>7</f></fb></harm>
+              <dir staff="1" place="above" tstamp="1"><rend fontstyle="normal">parfaite</rend></dir>
+            </measure>
+            <measure n="2">
+              <staff n="1">
+                <layer n="1">
+                  <note pname="c" oct="3" dur="4"/>
+                  <note pname="g" oct="3" dur="4"/>
+                  <note pname="a" oct="3" dur="2"/>
+                </layer>
+                <layer n="2">
+                  <space dur="2"/>
+                  <note pname="a" oct="2" dur="2"/>
+                </layer>
+              </staff>
+              <harm staff="1" place="below" tstamp="2"><fb><f>7</f></fb></harm>
+              <dir staff="1" place="above" tstamp="1"><rend fontstyle="normal">rompue</rend></dir>
+            </measure>
+            <measure n="3">
+              <staff n="1">
+                <layer n="1">
+                  <note pname="c" oct="3" dur="4"/>
+                  <note pname="f" oct="3" dur="4"/>
+                  <note pname="c" oct="3" dur="2"/>
+                </layer>
+                <layer n="2">
+                  <space dur="4"/>
+                  <note pname="f" oct="2" dur="4"/>
+                  <space dur="2"/>
+                </layer>
+              </staff>
+              <harm staff="1" place="below" tstamp="2"><fb><f>6</f><f>5</f></fb></harm>
+              <dir staff="1" place="above" tstamp="1"><rend fontstyle="normal">irrégulière</rend></dir>
+              <dir staff="1" place="below" tstamp="2.4">← double emploi →</dir>
+            </measure>
+            <measure n="4" right="dbl">
+              <staff n="1"><layer n="1">
+                <note pname="c" oct="3" dur="2"/>
+                <beam>
+                  <note pname="d" oct="3" dur="8"/>
+                  <note pname="g" oct="3" dur="8"/>
+                </beam>
+                <note pname="c" oct="3" dur="4"/>
+              </layer></staff>
+              <harm staff="1" place="below" tstamp="3"><fb><f>7</f></fb></harm>
+              <harm staff="1" place="below" tstamp="3.5"><fb><f>7</f></fb></harm>
+              <dir staff="1" place="above" tstamp="1"><rend fontstyle="normal">phrase harmonique</rend></dir>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

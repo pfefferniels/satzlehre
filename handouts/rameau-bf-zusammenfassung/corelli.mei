@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Rameaus Korrektur einer 5-6-Konsekutive Corellis</title>
+        <composer>Jean-Philippe Rameau</composer>
+      </titleStmt>
+      <pubStmt/>
+      <notesStmt>
+        <annot>Wie in Niels Pfeffer, Einführung in Rameaus Basse fondamentale (Mai 2020), Abschnitt 3.1: oben der Bass mit Rameaus Bezifferung, unten die basse fondamentale.</annot>
+      </notesStmt>
+      <sourceDesc>
+        <source>
+          <bibl>Jean-Philippe Rameau, Nouveau systême de musique théorique, Paris 1726, S. 99 f.</bibl>
+        </source>
+      </sourceDesc>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef>
+            <staffGrp bar.thru="false">
+              <staffDef n="1" lines="5">
+                <label>b.c.</label>
+                <clef shape="F" line="4"/>
+                <meterSig count="4" unit="4" visible="false"/>
+              </staffDef>
+              <staffDef n="2" lines="5">
+                <label>b.f.</label>
+                <clef shape="F" line="4"/>
+                <meterSig count="4" unit="4" visible="false"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1">
+              <staff n="1"><layer n="1">
+                <note pname="c" oct="3" dur="2"/>
+                <note pname="d" oct="3" dur="2"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="c" oct="3" dur="4"/>
+                <note pname="a" oct="2" dur="4"/>
+                <note pname="d" oct="3" dur="4"/>
+                <note pname="g" oct="2" dur="4"/>
+              </layer></staff>
+              <harm staff="1" place="below" tstamp="1"><fb><f>5</f></fb></harm>
+              <harm staff="1" place="below" tstamp="2"><fb><f>6</f><f>5</f></fb></harm>
+              <harm staff="1" place="below" tstamp="3"><fb><f>7</f></fb></harm>
+              <harm staff="1" place="below" tstamp="4"><fb><f>4</f><f>3</f></fb></harm>
+              <harm staff="2" place="below" tstamp="2"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="below" tstamp="3"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="below" tstamp="4"><fb><f>7</f></fb></harm>
+            </measure>
+            <measure n="2">
+              <staff n="1"><layer n="1">
+                <note pname="e" oct="3" dur="2"/>
+                <note pname="f" oct="3" dur="2"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="g" oct="3" dur="4"/>
+                <note pname="c" oct="3" dur="4"/>
+                <note pname="a" oct="3" dur="4"/>
+                <note pname="d" oct="3" dur="4"/>
+              </layer></staff>
+              <harm staff="1" place="below" tstamp="1"><fb><f>9</f></fb></harm>
+              <harm staff="1" place="below" tstamp="2"><fb><f>6</f></fb></harm>
+              <harm staff="1" place="below" tstamp="3"><fb><f>9</f></fb></harm>
+              <harm staff="1" place="below" tstamp="4"><fb><f>6</f><f>5</f></fb></harm>
+              <harm staff="2" place="below" tstamp="1"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="below" tstamp="2"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="below" tstamp="3"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="below" tstamp="4"><fb><f>7</f></fb></harm>
+            </measure>
+            <measure n="3" right="invis">
+              <staff n="1"><layer n="1">
+                <note pname="g" oct="3" dur="2"/>
+                <space dur="2"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="g" oct="3" dur="4"/>
+                <note pname="c" oct="3" dur="4"/>
+                <space dur="2"/>
+              </layer></staff>
+              <harm staff="1" place="below" tstamp="1"><fb><f>7</f></fb></harm>
+              <harm staff="1" place="below" tstamp="2"><fb><f>6</f><f>4</f></fb></harm>
+              <harm staff="2" place="below" tstamp="1"><fb><f>7</f></fb></harm>
+              <dir staff="2" place="below" tstamp="2.5"><rend fontstyle="normal">etc.</rend></dir>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

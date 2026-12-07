@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>L'Unique, T. 1–8, mit basse fondamentale</title>
+        <composer>François Couperin</composer>
+      </titleStmt>
+      <pubStmt/>
+      <notesStmt>
+        <annot>Basse continue und basse fondamentale aus Niels Pfeffers Analyse (Einführung in Rameaus Basse fondamentale, Mai 2020, Beispiel 1), ohne die Oberstimmen. Die Buchstaben verweisen auf die Kommentare im Text.</annot>
+      </notesStmt>
+      <sourceDesc>
+        <source>
+          <bibl>François Couperin, Second livre de pièces de clavecin, Paris 1717, Huitième ordre, Sarabande „L'Unique“.</bibl>
+        </source>
+      </sourceDesc>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef keysig="2s" meter.count="3" meter.unit="4">
+            <staffGrp bar.thru="false">
+              <staffDef n="1" lines="5">
+                <label>b.c.</label>
+                <clef shape="F" line="4"/>
+              </staffDef>
+              <staffDef n="2" lines="5">
+                <label>b.f.</label>
+                <clef shape="F" line="4"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1">
+              <staff n="1"><layer n="1">
+                <note pname="b" oct="2" dur="2" dots="1"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="b" oct="2" dur="4"/>
+                <note pname="c" oct="3" dur="2"/>
+              </layer></staff>
+              <harm staff="1" place="above" tstamp="2"><fb><f>2</f></fb></harm>
+              <harm staff="2" place="above" tstamp="2"><fb><f>7</f></fb></harm>
+            </measure>
+            <measure n="2">
+              <staff n="1"><layer n="1">
+                <note pname="a" oct="2" dur="2" dots="1" accid="s"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="f" oct="2" dur="2" dots="1"/>
+              </layer></staff>
+              <harm staff="1" place="above" tstamp="1"><fb><f>6</f><f>5</f></fb></harm>
+              <harm staff="2" place="above" tstamp="1"><fb><f>7</f><f>♯</f></fb></harm>
+            </measure>
+            <measure n="3">
+              <staff n="1"><layer n="1">
+                <note pname="d" oct="2" dur="2"/>
+                <note pname="e" oct="2" dur="4"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="f" oct="2" dur="4"/>
+                <note pname="b" oct="2" dur="4"/>
+                <beam>
+                  <note pname="e" oct="3" dur="8"/>
+                  <note pname="c" oct="3" dur="8"/>
+                </beam>
+              </layer></staff>
+              <harm staff="1" place="above" tstamp="1"><fb><f>9</f><f>7</f><f>♯5</f></fb></harm>
+              <harm staff="1" place="above" tstamp="2"><fb><f>6</f></fb></harm>
+              <harm staff="1" place="above" tstamp="3"><fb><f>7</f></fb></harm>
+              <harm staff="1" place="above" tstamp="3.5"><fb><f>6</f></fb></harm>
+              <harm staff="2" place="above" tstamp="1"><fb><f>7</f><f>♯</f></fb></harm>
+              <harm staff="2" place="above" tstamp="3"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="above" tstamp="3.5"><fb><f>7</f></fb></harm>
+              <dir staff="2" place="below" tstamp="1"><rend rend="box" fontstyle="normal">A</rend></dir>
+            </measure>
+            <measure n="4">
+              <staff n="1"><layer n="1">
+                <note pname="f" oct="2" dur="2"/>
+                <note pname="g" oct="2" dur="4"/>
+              </layer></staff>
+              <staff n="2">
+                <layer n="1">
+                  <note pname="f" oct="3" dur="2"/>
+                  <note pname="g" oct="3" dur="4"/>
+                </layer>
+                <layer n="2">
+                  <space dur="2"/>
+                  <note pname="b" oct="2" dur="4"/>
+                </layer>
+              </staff>
+              <harm staff="1" place="above" tstamp="1"><fb><f>7</f></fb></harm>
+              <harm staff="1" place="above" tstamp="2"><fb><f>6</f></fb></harm>
+              <harm staff="2" place="above" tstamp="1"><fb><f>7</f><f>♯</f></fb></harm>
+              <!-- The alternative's figure as plain text: Verovio stacks <harm> below the boxed letter. -->
+              <dir staff="2" place="below" tstamp="2.75"><rend fontstyle="italic" halign="right">oder</rend></dir>
+              <dir staff="2" place="below" tstamp="3"><rend fontstyle="normal" halign="center">6</rend></dir>
+              <dir staff="2" place="below" tstamp="3"><rend rend="box" fontstyle="normal">B</rend></dir>
+            </measure>
+            <measure n="5">
+              <staff n="1"><layer n="1">
+                <note pname="g" oct="3" dur="4"/>
+                <note pname="g" oct="3" dur="2" accid="s"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="g" oct="3" dur="4"/>
+                <note pname="e" oct="3" dur="2"/>
+              </layer></staff>
+              <harm staff="1" place="above" tstamp="2"><fb><f>6</f></fb></harm>
+              <harm staff="2" place="above" tstamp="2"><fb><f>7</f><f>♯</f></fb></harm>
+            </measure>
+            <measure n="6">
+              <staff n="1"><layer n="1">
+                <note pname="a" oct="3" dur="4"/>
+                <note pname="a" oct="2" dur="4"/>
+                <note pname="g" oct="2" dur="4" accid="n"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="a" oct="2" dur="2"/>
+                <note pname="a" oct="2" dur="4"/>
+              </layer></staff>
+              <harm staff="1" place="above" tstamp="3"><fb><f>2</f></fb></harm>
+              <harm staff="2" place="above" tstamp="3"><fb><f>7</f></fb></harm>
+            </measure>
+            <measure n="7">
+              <staff n="1"><layer n="1">
+                <note pname="f" oct="2" dur="4"/>
+                <note pname="a" oct="2" dur="2"/>
+              </layer></staff>
+              <staff n="2">
+                <layer n="1">
+                  <note pname="d" oct="3" dur="4"/>
+                  <note pname="e" oct="3" dur="4"/>
+                  <note pname="a" oct="2" dur="4"/>
+                </layer>
+                <layer n="2">
+                  <space dur="4"/>
+                  <note pname="a" oct="2" dur="4"/>
+                  <space dur="4"/>
+                </layer>
+              </staff>
+              <harm staff="1" place="above" tstamp="1"><fb><f>6</f></fb></harm>
+              <harm staff="1" place="above" tstamp="2"><fb><f>4</f></fb></harm>
+              <harm staff="1" place="above" tstamp="3"><fb><f>3</f></fb></harm>
+              <harm staff="2" place="above" tstamp="2"><fb><f>7</f></fb></harm>
+              <harm staff="2" place="above" tstamp="3"><fb><f>7</f></fb></harm>
+              <dir staff="2" place="below" tstamp="1.75"><rend fontstyle="italic" halign="right">oder</rend></dir>
+              <dir staff="2" place="below" tstamp="2"><rend fontstyle="normal" halign="center">4</rend></dir>
+              <dir staff="2" place="below" tstamp="2"><rend rend="box" fontstyle="normal">C</rend></dir>
+            </measure>
+            <measure n="8" right="dbl">
+              <staff n="1"><layer n="1">
+                <note pname="d" oct="2" dur="2" dots="1"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="d" oct="3" dur="2" dots="1"/>
+              </layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>

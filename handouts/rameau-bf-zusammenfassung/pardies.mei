@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei" meiversion="5.0">
+  <meiHead>
+    <fileDesc>
+      <titleStmt>
+        <title>Konsonanz und Dissonanz als Ruhe und Bewegung</title>
+        <composer>Jean-Philippe Rameau</composer>
+      </titleStmt>
+      <pubStmt/>
+      <notesStmt>
+        <annot>Wie in Niels Pfeffer, Einführung in Rameaus Basse fondamentale (Mai 2020), Abschnitt 2.1.</annot>
+      </notesStmt>
+      <sourceDesc>
+        <source>
+          <bibl>Thomas Christensen, Rameau and Musical Thought in the Enlightenment, Cambridge 1998, S. 108.</bibl>
+        </source>
+      </sourceDesc>
+    </fileDesc>
+  </meiHead>
+  <music>
+    <body>
+      <mdiv>
+        <score>
+          <scoreDef>
+            <staffGrp>
+              <staffDef n="1" lines="5">
+                <clef shape="G" line="2"/>
+                <meterSig count="4" unit="4" visible="false"/>
+              </staffDef>
+              <staffDef n="2" lines="5">
+                <clef shape="G" line="2"/>
+                <meterSig count="4" unit="4" visible="false"/>
+              </staffDef>
+              <staffDef n="3" lines="5">
+                <clef shape="F" line="4"/>
+                <meterSig count="4" unit="4" visible="false"/>
+              </staffDef>
+            </staffGrp>
+          </scoreDef>
+          <section>
+            <measure n="1" metcon="false">
+              <staff n="1"><layer n="1"><note pname="e" oct="5" dur="2"/></layer></staff>
+              <staff n="2"><layer n="1"><note pname="g" oct="5" dur="2" tie="i"/></layer></staff>
+              <staff n="3"><layer n="1"><note pname="c" oct="4" dur="2"/></layer></staff>
+            </measure>
+            <measure n="2">
+              <staff n="1"><layer n="1">
+                <note pname="a" oct="5" dur="2"/>
+                <note pname="a" oct="5" dur="2"/>
+              </layer></staff>
+              <staff n="2"><layer n="1">
+                <note pname="g" oct="5" dur="2" tie="t"/>
+                <note pname="f" oct="5" dur="2" tie="i"/>
+              </layer></staff>
+              <staff n="3"><layer n="1">
+                <note pname="a" oct="3" dur="2"/>
+                <note pname="d" oct="3" dur="2"/>
+              </layer></staff>
+              <harm staff="3" place="below" tstamp="1"><fb><f>7</f></fb></harm>
+            </measure>
+            <measure n="3">
+              <staff n="1"><layer n="1"><note pname="g" oct="5" dur="1"/></layer></staff>
+              <staff n="2"><layer n="1"><note pname="f" oct="5" dur="1" tie="t"/></layer></staff>
+              <staff n="3"><layer n="1"><note pname="g" oct="3" dur="1"/></layer></staff>
+              <harm staff="3" place="below" tstamp="1"><fb><f>7</f></fb></harm>
+            </measure>
+            <measure n="4" right="dbl">
+              <staff n="1"><layer n="1"><note pname="g" oct="5" dur="1"/></layer></staff>
+              <staff n="2"><layer n="1"><note pname="e" oct="5" dur="1"/></layer></staff>
+              <staff n="3"><layer n="1"><note pname="c" oct="3" dur="1"/></layer></staff>
+            </measure>
+          </section>
+        </score>
+      </mdiv>
+    </body>
+  </music>
+</mei>
