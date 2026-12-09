@@ -203,6 +203,46 @@
   max-height: none;
 }
 
+/* An example filling the slide height, with its Nachweis beneath: the image yields the line's height. */
+.reveal .cited {
+  height: 704px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.reveal .cited img {
+  min-height: 0;
+  max-width: 100%;
+  max-height: none;
+  object-fit: contain;
+  margin: 0;
+}
+
+/* Homework crops in rows, each in a thin black frame; a row sets the height of its images in --row. */
+.reveal .collage {
+  height: 704px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.reveal .collage > div {
+  display: flex;
+  gap: 20px;
+}
+
+.reveal .collage img {
+  height: var(--row);
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 1px solid #000000;
+}
+
 /* The Spotify player of js/recording.js at the foot of the slide; the score leaves room for it. */
 .reveal section[data-spotify] .score-only,
 .reveal section[data-spotify] .edition { height: 610px; }
